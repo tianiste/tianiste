@@ -29,7 +29,11 @@ Go microservices for an energy-sector platform, communicating asynchronously ove
 
 ### Dragonhack 2026 · Winner, "Best use of APIs"
 
-[Cenko](https://cenko.app): all deals from Slovenia's major grocery chains in one place. I built the concurrent scraper for Mercator, Spar, Lidl, Tuš and Tuš drogerija.
+[Cenko](https://cenko.app): all deals from Slovenia's major grocery chains in one place. I built the concurrent scraper for Mercator, Spar, Lidl, Tuš and Tuš drogerija, first in Go, then in Python.
+
+### AdaHack 2026 · zDoma
+
+Working prototype for monitoring heart-failure patients at home after hospital discharge, built in a team of four for the IXTLAN TEAM challenge.
 
 ## Live projects
 
@@ -48,7 +52,7 @@ Go microservices for an energy-sector platform, communicating asynchronously ove
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://umcalendar.com">UM Calendar</a></h3>
-      <p>FOV timetables as subscribable .ics feeds. Cron Triggers keep the calendars in sync with the university's source, using conditional requests to skip unchanged files. Earlier versions were written in Python, C# and Go.</p>
+      <p>FOV timetables as subscribable .ics feeds. Cron Triggers check the university's source every hour, using conditional requests to skip unchanged files: about 48k API requests in 30 days (Nov–Dec 2026). Earlier versions were written in Python, C# and Go.</p>
       <p>
         <img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/typescript/typescript-original.svg" width="22" height="22" alt="" /> <img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/cloudflareworkers/cloudflareworkers-original.svg" width="22" height="22" alt="" /> <img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/vuejs/vuejs-original.svg" width="22" height="22" alt="" /><br />
         <sub>TypeScript · Cloudflare Workers + D1 · Vue</sub>
