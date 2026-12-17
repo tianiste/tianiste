@@ -1,47 +1,43 @@
-<p align="center">
-   <img src="https://raw.githubusercontent.com/tianiste/tianiste/main/github-banner.png" />
-</p>
+## Tian Istenič
 
-<h2 align="center">Tian Istenič</h2>
+Backend developer (Go) · Information Systems student at FOV, University of Maribor · Žiri, Slovenia
 
-<p align="center">
-Backend developer focused on building reliable systems and data-driven applications  
-Go • Python • C# (.NET)
-</p>
+Open to a backend internship or student job in Ljubljana (hybrid or remote).
 
----
+### Experience
 
-## Projects
+**NGEN** · Backend Developer intern · Jun–Sep 2026  
+Go microservices for an energy-sector platform, communicating asynchronously over RabbitMQ, with PostgreSQL. Worked with the industrial/energy protocols Modbus and IEC-104, CI/CD with Gitea Actions and Docker, and added security scanning with OSV-Scanner.
 
-**Workout Tracker API**  
-REST API with authentication (JWT), PostgreSQL and Docker  
+**Dragonhack 2026** · Winner, "Best use of APIs"  
+[Cenko](https://cenko.app): all deals from Slovenia's major grocery chains in one place. I built the concurrent scraper for Mercator, Spar, Lidl, Tuš and Tuš drogerija.
 
-**UM Calendar API**  
-Backend system with automated data scraping for university schedules (Azure)  
+### Live projects
 
-**Weather API**  
-API with Redis caching for improved performance  
+**[SkyProgression](https://skyprogression.dev)** · Java, TypeScript, Astro, Cloudflare Workers  
+Hypixel SkyBlock progression mod, website and API. The API is a Cloudflare Worker with caching and rate limiting: about 47k API requests and 500 site visits in 30 days (Nov–Dec 2026).  
+[mod](https://github.com/tianiste/SkyProgression) · [API](https://github.com/tianiste/SkyProgression-API) · [website](https://github.com/tianiste/SkyProgression-WEB)
 
-**URL Shortener**  
-Lightweight backend service for link redirection  
+**[UM Calendar](https://umcalendar.com)** · TypeScript, Cloudflare Workers + D1, Vue  
+FOV timetables as subscribable .ics feeds. Cron Triggers keep the calendars in sync with the university's source, using conditional requests to skip unchanged files. Earlier versions were written in Python, C# and Go.  
+[frontend](https://github.com/tianiste/um-calendar-frontend) · [API](https://github.com/tianiste/um-calendar-backend-ts)
 
----
+**[Cenko](https://cenko.app)** · Dragonhack 2026 winner (see above)
 
-## Core Skills
+### Systems projects in Go
 
-**Languages & Backend**  
-Go (Gin), Python (FastAPI, Flask), C# (.NET)
+- [shell-go](https://github.com/tianiste/shell-go): a POSIX-style shell with pipelines, redirection, quoting, persistent history and tab completion.
+- [load-balancer](https://github.com/tianiste/load-balancer): round-robin HTTP load balancer with active and passive health checks and retries.
+- [rate-limiter](https://github.com/tianiste/rate-limiter): concurrency-safe leaky-bucket rate limiter.
 
-**Databases**  
-PostgreSQL, Redis, MongoDB
+### Stack
 
-**Tools**  
-Git, Docker, Linux, Azure
+```text
+Go · PostgreSQL · Redis · RabbitMQ · Docker · REST APIs · CI/CD
+Also: TypeScript (Cloudflare Workers) · Java · Python · C#
+AI coding tools I use daily: Claude Code, Codex
+```
 
----
+### Contact
 
-## Contact
-
-GitHub: https://github.com/tianiste  
-LinkedIn: https://www.linkedin.com/in/tian-isteni%C4%8D-764a97238/  
-Email: tian.istenic34@gmail.com
+[tianistenic.dev](https://tianistenic.dev) · [LinkedIn](https://www.linkedin.com/in/tian-istenic) · [tian.istenic34@gmail.com](mailto:tian.istenic34@gmail.com)
