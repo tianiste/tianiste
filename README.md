@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Backend developer (Go)</b> · Information Systems student at FOV, University of Maribor<br />
-  Based in Žiri, Slovenia · Open to a backend internship or student job in Ljubljana (hybrid or remote)
+  Open to a backend internship or student job in Ljubljana (hybrid or remote)
 </p>
 
 <p align="center">
